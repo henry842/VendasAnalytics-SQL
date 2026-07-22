@@ -63,7 +63,7 @@ Objetivo principal: Usar consultas SQL para analisar comportamento de vendas, in
 
 ### Chapter 1 - Data Understanding | Entendimento dos Dados
 
-![Data Understanding | Entendimento dos Dados](assets/readme/project_overview.svg)
+![Data Understanding | Entendimento dos Dados](assets/grafico_01.png)
 
 **EN**
 
